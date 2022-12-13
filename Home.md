@@ -11,4 +11,5 @@
 - Lombok : @Getter, @Setter, @NoArgConstructor, @Data, @ToString, ...
 - DTO(VO), DAO(Repository), Entity(Table, Domain)
 - [ORM, JPA, Spring Data JPA 적용하기](https://youtu.be/OiAYmtq4Av8)
+- [로깅 프레임워크 Logback 적용하기](https://youtu.be/fkwb8coxBJM)
 
