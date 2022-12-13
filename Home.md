@@ -8,3 +8,6 @@
 - DataBase 연결
 - POST API : @PostMapping, @RequestBody(Map<?,?)>)
 - [PUT API, DELETE API](https://youtu.be/oNSj_9mwtz4) : @DeleteMapping, @PutMapping, @PatchMapping
+- Lombok : @Getter, @Setter, @NoArgConstructor, @Data, @ToString, ...
+- DTO(VO), DAO(Repository), Entity(Table, Domain)
+- [ORM, JPA, Spring Data JPA 적용하기](https://youtu.be/OiAYmtq4Av8)
