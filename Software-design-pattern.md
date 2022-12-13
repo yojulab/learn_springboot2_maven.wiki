@@ -1,0 +1,2 @@
+- 디자인 패턴 : GoF(Gang of Four) 23개 패턴(생성/구조/행동)
+- https://en.wikipedia.org/wiki/Software_design_pattern
