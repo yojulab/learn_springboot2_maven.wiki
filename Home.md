@@ -10,6 +10,9 @@
 - [PUT API, DELETE API](https://youtu.be/oNSj_9mwtz4) : @DeleteMapping, @PutMapping, @PatchMapping
 - Lombok : @Getter, @Setter, @NoArgConstructor, @Data, @ToString, ...
 - DTO(VO), DAO(Repository), Entity(Table, Domain)
-- [ORM, JPA, Spring Data JPA 적용하기](https://youtu.be/OiAYmtq4Av8)
-- [로깅 프레임워크 Logback 적용하기](https://youtu.be/fkwb8coxBJM)
+- ORM(Persistent API) : JPA(Spring Data JPA), Hibernate 
+   + 장점
+   + 단점 
+- logback : https://gustavopeiretti.com/logging-with-spring-boot/
+- [스프링 부트에서의 유효성 검증 (Validation) [ 스프링 부트 (Spring Boot) ]](https://youtu.be/J_7xasdHBZI)
 
