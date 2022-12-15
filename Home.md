@@ -14,5 +14,8 @@
    + 장점
    + 단점 
 - logback : https://gustavopeiretti.com/logging-with-spring-boot/
-- [스프링 부트에서의 유효성 검증 (Validation) [ 스프링 부트 (Spring Boot) ]](https://youtu.be/J_7xasdHBZI)
+- Validation : add pack stater-validation, @Valid
+- Exception 
+   + @ControllerAdvice, @ExceptionHandler
+   + [서비스 특성에 맞춘 예외 처리 방법 Custom Exception [ 스프링 부트 (Spring Boot) ]](https://youtu.be/5XHhAhN-9po)
 
