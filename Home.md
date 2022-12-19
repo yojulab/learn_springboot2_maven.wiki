@@ -17,5 +17,9 @@
 - Validation : add pack stater-validation, @Valid
 - Exception 
    + @ControllerAdvice, @ExceptionHandler
-   + [서비스 특성에 맞춘 예외 처리 방법 Custom Exception [ 스프링 부트 (Spring Boot) ]](https://youtu.be/5XHhAhN-9po)
+   + Custom Exception
+- RestTemplate
+   + 비동기 방식에는 AsyncRestTemplate 사용 가능
+   + getForObject(), getForEntity(), postForEntity(), delete(), exchange()
+- (테스트 코드 적용하기 (JUnit, TDD) [ 스프링 부트 (Spring Boot) ])[https://youtu.be/SFVWo0Z5Ppo]
 
