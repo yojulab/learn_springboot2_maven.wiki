@@ -18,6 +18,29 @@
 - Exception 
    + @ControllerAdvice, @ExceptionHandler
    + Custom Exception
+---
+예외 클래스
+모든 예외 클래스는 Throwable 클래스를 상속 받고 있음
+Exception은 수많은 자식 클래스가 있음
+RuntimeException은 Unchecked Exception이며, 그 외 Exception은 Checked Exception으로 볼 수 있음
+처리여부
+확인시점
+예외발생시 트랜잭션
+Checked Exception
+반드시 예외 처리 필요
+컴파일 단계
+롤백하지 않음
+대표 예외
+10Exception
+SQLException
+Unchecked Exception
+명시적 처리 강제하지 않음
+실행 중 단계
+롤백함
+NullPointerExcepti@
+Illegal ArgumentException
+IndexOutOfBoundException
+---
 - RestTemplate
    + 비동기 방식에는 AsyncRestTemplate 사용 가능
    + getForObject(), getForEntity(), postForEntity(), delete(), exchange()
