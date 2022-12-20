@@ -17,7 +17,8 @@
 - Spring Boot : Spring Framework 설정들을 자동화하는 Spring 기반 프레임워크
    + spring-boot-starter-web-service : SOAP 웹 서비스
    + spring-boot-starter-web : RESTful 응용 프로그램
-   + spring-boot-starter-test : 단위 테스트, 통합 테스트 spring-boot-starter-jdbc : 기본적인 JDBC
+   + spring-boot-starter-test : 단위 테스트, 통합 테스트 
+   + spring-boot-starter-jdbc : 기본적인 JDBC
    + spring-boot-starter-security : 스프링 시큐리티 (인증, 권한)
    + spring-boot-starter-data-jpa: Spring Data JPA (Hibernate)
    + spring-boot-starter-cache
