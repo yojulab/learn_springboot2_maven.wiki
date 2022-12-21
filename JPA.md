@@ -1,0 +1,1 @@
+- [JPA 강의를 시작합니다. [ JPA (Java Persistence API) ]](https://youtu.be/5DAW3CCZ_rU)
