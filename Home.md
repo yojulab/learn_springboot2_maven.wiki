@@ -1,3 +1,4 @@
+## [스프링부트 개념 정리 Youtube](https://youtube.com/playlist?list=PL93mKxaRDidG_OIfRQ4nztPQ13y74lCYg)
 - 아래 요소들 통해 느슨한 결합 (Loose Coupling)
    + 의존성 주입(DI, Dependency Injection)
    + 제어역전(IoC, Inversion of Control)
