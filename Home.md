@@ -1,4 +1,14 @@
 ## [스프링부트 개념 정리 Youtube](https://youtube.com/playlist?list=PL93mKxaRDidG_OIfRQ4nztPQ13y74lCYg)
+• 스프링은 프레임워크이다.
+• 스프링은 오픈소스이다.
+• 스프링은 IOC 컨테이너를 가진다.
+• 스프링은 미 를 지원한다.
+• 스프링은 엄청나게 많은 필터를 가지고 있다.
+• 스프링은 엄청나게 많은 어노테이션을 가지고 있다.
+• 스프링은 MessageConverter를 가지고 있다. 기본값은 현재 Json이다.
+• 스프링은 BufferedReader와 BufferedWriter를 쉽게 사용할 수 있다.
+• 스프링은 계속 발전중이다.
+---
 - 아래 요소들 통해 느슨한 결합 (Loose Coupling)
    + 의존성 주입(DI, Dependency Injection)
    + 제어역전(IoC, Inversion of Control)
