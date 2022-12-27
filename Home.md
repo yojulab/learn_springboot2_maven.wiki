@@ -1,9 +1,9 @@
-## [스프링부트 개념 정리 Youtube](https://youtube.com/playlist?list=PL93mKxaRDidG_OIfRQ4nztPQ13y74lCYg)   
-• 스프링은 프레임워크이고, 오픈소스이다.  
-• 스프링은 IOC 컨테이너를 가진다.  
-• 스프링은 엄청나게 많은 필터를 가지고 있다.  
-• 스프링은 엄청나게 많은 어노테이션을 가지고 있다.  
+- [스프링부트 개념 정리 Youtube](https://youtube.com/playlist?list=PL93mKxaRDidG_OIfRQ4nztPQ13y74lCYg)
+- learn refer : [desc with code](https://www.tutorialspoint.com/spring_boot/index.htm)
 
+## Spring Framework Features
+- offical : https://spring.io/
+- wiki : https://en.wikipedia.org/wiki/Spring_Framework
 
 ## Spring MVC vs Spring Boot
 ![](https://velog.velcdn.com/images%2Fhellonayeon%2Fpost%2F047d6d35-3f1a-4868-8aeb-c4a95b24caec%2Fimage.png)
