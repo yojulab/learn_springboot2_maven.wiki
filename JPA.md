@@ -1,5 +1,5 @@
 - **[JPA 기초]**(https://youtube.com/playlist?list=PLwouWTPuIjUi9Sih9mEci4Rqhz1VqiQXX)
-- [JPA 강의를 시작합니다. [ JPA (Java Persistence API) ]](https://youtu.be/5DAW3CCZ_rU)
+- [JPA 강의를 시작합니다. [ JPA (Java Persistence API) ]](https://youtube.com/playlist?list=PLlTylS8uB2fAnOge-kDI0ZQxgj78bdTOO)
 
 ### [Accessing Data with JPA](https://spring.io/guides/gs/accessing-data-jpa/)
 Learn how to work with JPA data persistence using Spring Data JPA.
