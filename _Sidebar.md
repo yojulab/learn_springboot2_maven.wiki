@@ -1,4 +1,5 @@
 - [Spring Boot Initializr](https://start.spring.io/)
 - [spring.io/guides](https://spring.io/guides)
+- [spring application-properties](https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html)
 - [google api console](https://console.cloud.google.com/)
 - [google java style guide](https://google.github.io/styleguide/javaguide.html)
