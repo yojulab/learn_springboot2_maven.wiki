@@ -1,10 +1,7 @@
-- [스프링부트 개념 정리 Youtube](https://youtube.com/playlist?list=PL93mKxaRDidG_OIfRQ4nztPQ13y74lCYg)
-- learn refer : [desc with code](https://www.tutorialspoint.com/spring_boot/index.htm)
-
-## Spring Framework Features
 - offical : https://spring.io/
 - wiki : https://en.wikipedia.org/wiki/Spring_Framework
-
+- refer : https://se.ewi.tudelft.nl/desosa2019/chapters/spring-boot/
+![https://se.ewi.tudelft.nl/desosa2019/chapters/spring-boot/](https://se.ewi.tudelft.nl/desosa2019/chapters/spring-boot/images/spring-boot/spring_versions.PNG)
 ## Spring vs Spring Boot
 ![](https://velog.velcdn.com/images%2Fhellonayeon%2Fpost%2F047d6d35-3f1a-4868-8aeb-c4a95b24caec%2Fimage.png)
 - Spring Framework : Java 기반 웹 애플리케이션 개발을 위한 오픈소스 프레임워크
