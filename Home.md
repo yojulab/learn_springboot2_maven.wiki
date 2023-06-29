@@ -5,7 +5,7 @@
 - offical : https://spring.io/
 - wiki : https://en.wikipedia.org/wiki/Spring_Framework
 
-## Spring MVC vs Spring Boot
+## Spring vs Spring Boot
 ![](https://velog.velcdn.com/images%2Fhellonayeon%2Fpost%2F047d6d35-3f1a-4868-8aeb-c4a95b24caec%2Fimage.png)
 - Spring Framework : Java 기반 웹 애플리케이션 개발을 위한 오픈소스 프레임워크
    - Spring MVC, Expression Language (SpEL), JDBC
