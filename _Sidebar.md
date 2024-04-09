@@ -2,6 +2,5 @@
 - [spring.io/guides](https://spring.io/guides)
 - [spring application-properties](https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html)
 - [google api console](https://console.cloud.google.com/)
-- [google java style guide](https://google.github.io/styleguide/javaguide.html)
 - [jwt](https://jwt.io/)
 - [Swagger 2](https://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
